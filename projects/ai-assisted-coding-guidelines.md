@@ -16,6 +16,16 @@ layout: plain
     padding-bottom: 6px;
     border-bottom: 3px solid #f39c12;
   }
+  /* Themes (e.g. "Quality and trust"): a dark grey banner above their topical areas */
+  .ai-guidelines .theme-title {
+    font-size: 22px;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #555555;
+    padding: 8px 16px;
+    margin: 50px 0 10px;
+    border-radius: 3px;
+  }
   /* Guidelines: italic, red, with an orange side bar */
   .ai-guidelines h2 {
     font-size: 19px;

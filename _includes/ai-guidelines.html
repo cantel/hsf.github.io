@@ -1,12 +1,17 @@
 {% comment %}
   Lists all AI-assisted coding guidelines (files in _ai-guidelines/), grouped
-  by topical area. Areas and guidelines appear in order of the guidelines'
-  `order` numbers. The files are generated from the authors' drafts.
+  by theme, then by topical area. Themes, areas and guidelines appear in order
+  of the guidelines' `order` numbers. The files are generated from the
+  authors' drafts.
 {% endcomment %}
 {% assign guidelines = site.ai-guidelines | sort: "order" %}
-{% assign areas = guidelines | map: "area" | uniq %}
+{% assign themes = guidelines | map: "theme" | uniq %}
+{% for theme in themes %}
+{% assign in_theme = guidelines | where: "theme", theme %}
+<div class="theme-title" role="heading" aria-level="1" id="theme-{{ theme }}">{{ in_theme.first.theme_title }}</div>
+{% assign areas = in_theme | map: "area" | uniq %}
 {% for area in areas %}
-{% assign in_area = guidelines | where: "area", area %}
+{% assign in_area = in_theme | where: "area", area %}
 <h1 id="area-{{ area }}">{{ in_area.first.area_title }}</h1>
 {% for guideline in in_area %}
 <div class="guideline" markdown="1">
@@ -14,5 +19,6 @@
 {{ guideline.content }}
 
 </div>
+{% endfor %}
 {% endfor %}
 {% endfor %}

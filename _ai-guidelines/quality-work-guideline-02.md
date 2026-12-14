@@ -1,6 +1,8 @@
 ---
 # GENERATED from the authors' drafts (02-thorough-project-planning.md).
 # Please don't edit by hand: send changes to the authors of this page.
+theme: "quality-trust"
+theme_title: "Quality and trust"
 area: "quality-work"
 area_title: "More quality work, not more code"
 order: 2
