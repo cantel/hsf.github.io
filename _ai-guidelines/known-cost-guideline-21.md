@@ -30,7 +30,6 @@ order: 21
 
 * Acknowledge the environmental and social cost of LLMs and AI tools in your work. *[Transparency, disclosure and provenance · Sustainability · Equity and access]* ([Ten Rules, discussion](https://arxiv.org/html/2510.22254v2#S3.SS0.SSS0.Px1); [SSI, section 1](https://www.software.ac.uk/guide/responsible-use-ai-research-software); [SSI stack, sections 1 and 2](https://www.software.ac.uk/guide/responsible-stack-edi-green-computing-and-ai)); [HSF Seminar on Assessing and Mitigating Sustainable Costs of Frontier AI](https://indico.cern.ch/event/1689368/))
 * Favour tools that disclose their environmental impact openly, together with how they measured it. *[Transparency, disclosure and provenance · Sustainability]*
-* Follow guidance to reduce your individual energy use. [Link to the how-to: to add] *[Sustainability]*
 * Favour providers with verified renewable energy commitments. *[Sustainability]* ([SSI stack, section 2](https://www.software.ac.uk/guide/responsible-stack-edi-green-computing-and-ai))
 * If AI-assisted work is a significant part of a project's computing, list its projected carbon cost as a named line (e.g in the budget or grant application). *[Sustainability · Transparency, disclosure and provenance]* ([SSI stack, sections 1 and 3](https://www.software.ac.uk/guide/responsible-stack-edi-green-computing-and-ai))
 
