@@ -8,7 +8,7 @@ area_title: "Keep the review burden manageable for humans"
 order: 7
 ---
 
-## Consider holding AI-assisted work to the standard you would apply to work written by hand: you can explain what you submit.
+## Hold AI-assisted contributions to the same standard as any other: A human owns and understands submitted work.
 
 *Principles: Human accountability · Verifiability and independent acceptance · Transparency, disclosure and provenance*
 
@@ -24,7 +24,6 @@ order: 7
 * Plausible, familiar-looking work can still be wrong, so it deserves the same critical review as work from outside the project team. ([RSQKit, Q8](https://everse.software/RSQKit/managed_or_cloud_coding_agents))
 * Responsibility stays with the person. "The AI wrote it" is not a defence, and you are expected to understand an implementation well enough to defend it. ([Ten Rules, discussion](https://arxiv.org/html/2510.22254v2#S3.SS0.SSS0.Px1))
 * AI-generated activity can look useful while consuming review capacity: duplicate issues, noisy comments, plausible but low-value pull requests and broad refactors. ([RSQKit, CC4](https://everse.software/RSQKit/cross_cutting_practices))
-* A workflow that turns a researcher or maintainer into a rubber stamp is not a quality workflow. ([RSQKit, G3](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))
 * When AI work arrives as an ordinary-looking pull request, it can become unclear who owns the change, who checked it and why it is correct. ([RSQKit, R9](https://everse.software/RSQKit/ci_pr_repository_agents))
 
 </details>
@@ -33,7 +32,7 @@ order: 7
 <summary><h3>Operational suggestions</h3></summary>
 
 * Hold yourself and others to the same standard as before Gen-AI: as a developer, be able to explain what you submit. *[Human accountability]* ([RSQKit, CC3](https://everse.software/RSQKit/cross_cutting_practices); [RSQKit, Q5](https://everse.software/RSQKit/editor_integrated_local_assistant))
-* Follow the same practices as earlier for pull requests:
+* Follow the same basic practices for pull requests as before Gen-AI:
   * Keep each one specific, with a single objective. *[Bounded autonomy and control]* ([Ten Rules, rule 10](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/quality/rule10.md); [RSQKit, G3](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))
   * Show the tests that go with the change, and say whether tests were added or updated. *[Verifiability and independent acceptance]* ([Ten Rules, rule 6](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/testing/rule6.md); [RSQKit, Q5](https://everse.software/RSQKit/editor_integrated_local_assistant))
   * Commit incrementally and write a good commit story, with the rationale for each change. *[Transparency, disclosure and provenance]* ([RSQKit, Q5](https://everse.software/RSQKit/editor_integrated_local_assistant); [RSQKit, Q9](https://everse.software/RSQKit/ci_pr_repository_agents); [Ten Rules, rule 10](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/quality/rule10.md))
