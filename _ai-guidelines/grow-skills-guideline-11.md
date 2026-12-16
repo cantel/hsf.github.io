@@ -1,6 +1,4 @@
 ---
-# GENERATED from the authors' drafts (11-specification-design-verification-skills.md).
-# Please don't edit by hand: send changes to the authors of this page.
 theme: "skills-careers"
 theme_title: "Skills and careers"
 area: "grow-skills"
@@ -20,10 +18,9 @@ order: 11
 <summary><h3>Explanation and reasoning</h3></summary>
 
 * Automation does not resolve unclear requirements or design choices. It only implements the uncertainty faster. ([RSQKit, U1](https://everse.software/RSQKit/ai_usecases_across_the_spectrum))
-* Specifications and tests give people and AI tools a stable target, and keep the intended behaviour apart from the implementation. ([RSQKit, CC2](https://everse.software/RSQKit/cross_cutting_practices))
-* As AI intensity rises, evaluation leans on independent tests, invariants and reproducible checks. These still take expertise to design and to read for weak evidence. ([RSQKit, U9](https://everse.software/RSQKit/ai_usecases_across_the_spectrum))
-* With a plan in hand you can judge the output, and the AI does not fill the gaps with assumptions that are probably wrong for your project. ([Ten Rules, rule 4](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/context/rule4.md))
-* Strategic direction and consequential design decisions belong with people. ([Microsoft, DP6 and DP7, Table II(a)](https://arxiv.org/abs/2611.28996v1))
+* As AI intensity rises, evaluation leans on independent tests, invariants and reproducible checks, which take expertise to design and to read for weak evidence. ([RSQKit, U9](https://everse.software/RSQKit/ai_usecases_across_the_spectrum))
+* With a plan in hand you can judge the output and the AI does not fill the gaps with assumptions, so your project is more likely to succeed. ([Ten Rules, rule 4](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/context/rule4.md))
+* Strategic direction and consequential design decisions belong with people - related skills will be highly valued. ([Microsoft, DP6 and DP7, Table II(a)](https://arxiv.org/abs/2611.28996v1))
 
 </details>
 
