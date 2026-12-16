@@ -1,6 +1,4 @@
 ---
-# GENERATED from the authors' drafts (18-highlight-domain-expertise.md).
-# Please don't edit by hand: send changes to the authors of this page.
 theme: "skills-careers"
 theme_title: "Skills and careers"
 area: "recognition"
@@ -8,7 +6,7 @@ area_title: "Stay recognised and employable, AI or not"
 order: 18
 ---
 
-## Consider highlighting the parts of your software work that still need domain expertise and human judgement.
+## Consider highlighting the human contributions in your software work.
 
 *Principles: Transparency, disclosure and provenance · Human accountability · Capability preservation*
 
@@ -20,10 +18,10 @@ order: 18
 <details markdown="1">
 <summary><h3>Explanation and reasoning</h3></summary>
 
-* Scientific assumptions can depend on domain knowledge, data provenance and experimental context that code alone does not reveal. ([RSQKit, G2](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))
-* Consequences scale with software maturity and use. A quick visualisation script has different requirements from clinical, safety-critical or other high-consequence software. ([RSQKit, G2](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))
-* Security- and performance-critical decisions and consequential design and planning decisions are reserved for people. ([Microsoft, DV6 and DP6, Table II(a)](https://arxiv.org/abs/2611.28996v1))
-* Framing decisions that involve domain expertise and method stay with people. ([Ten Rules, rule 2](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/prep/rule2.md))
+* Code alone does not reveal scientific assumptions and experimental context - domain knowledge can be crucial. ([RSQKit, G2](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))
+* Consequences from lack of human judgement can be severe, for instance, for clinical or safety-critical software. ([RSQKit, G2](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))
+* Framing and understanding a problem is a human task. ([Ten Rules, rule 2](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/prep/rule2.md))
+* While emphasis is often made on highlighting where AI was used, the human role should be highlighted equally so its importance is not lost.
 
 </details>
 
