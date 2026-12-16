@@ -1,6 +1,4 @@
 ---
-# GENERATED from the authors' drafts (13-learn-the-tools-from-evidence.md).
-# Please don't edit by hand: send changes to the authors of this page.
 theme: "skills-careers"
 theme_title: "Skills and careers"
 area: "critical-eye"
@@ -24,7 +22,7 @@ order: 13
 * GenAI tools are fallible tool-using systems that can damage the code, data or systems they can reach. ([RSQKit, G2](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))
 * Higher-intensity use is not justified simply because a tool offers the feature. ([RSQKit, CC8](https://everse.software/RSQKit/cross_cutting_practices))
 * Even when you follow good practice, flawless interactions are the exception. ([Ten Rules, conclusion](https://arxiv.org/html/2510.22254v2#S3))
-* The costs go beyond code quality: energy use, unclear licensing and ownership, plagiarism and privacy risks. ([SSI, section 1](https://www.software.ac.uk/guide/responsible-use-ai-research-software); [SSI stack, section 1](https://www.software.ac.uk/guide/responsible-stack-edi-green-computing-and-ai))
+* The costs go beyond code quality such as energy use, unclear licensing and ownership, plagiarism and privacy risks. ([SSI, section 1](https://www.software.ac.uk/guide/responsible-use-ai-research-software); [SSI stack, section 1](https://www.software.ac.uk/guide/responsible-stack-edi-green-computing-and-ai))
 
 </details>
 
@@ -36,7 +34,7 @@ order: 13
 * Learn what risk comes with each level of AI intensity. It rises with autonomy, authority and context, so ask what the tool can see, what it can change and what happens if it is wrong. *[Bounded autonomy and control · Proportionality]* ([RSQKit, G2](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))
 * Check claims about productivity or quality against evidence before you adopt a tool or a practice. Ask what a claim rests on, and remember that the evidence is mixed. *[Verifiability and independent acceptance]* ([Ten Rules, introduction](https://arxiv.org/html/2510.22254v2#S1))
 * Try new tools on low-stakes work first. Start simple and extend later, and give the tool its own working copy. *[Bounded autonomy and control · Proportionality]* ([RSQKit, CC1](https://everse.software/RSQKit/cross_cutting_practices); [RSQKit, CC9](https://everse.software/RSQKit/cross_cutting_practices))
-* Learn the wider costs and risks: energy use, licensing and ownership, plagiarism and privacy. *[Sustainability · Security and privacy]* ([SSI, section 1](https://www.software.ac.uk/guide/responsible-use-ai-research-software); [SSI stack, section 1](https://www.software.ac.uk/guide/responsible-stack-edi-green-computing-and-ai))
+* Learn about the wider costs and risks: energy use, licensing and ownership, plagiarism and privacy. *[Sustainability · Security and privacy]* ([SSI, section 1](https://www.software.ac.uk/guide/responsible-use-ai-research-software); [SSI stack, section 1](https://www.software.ac.uk/guide/responsible-stack-edi-green-computing-and-ai))
 * Know the valid reasons not to use AI for a task, such as skill development, learning, reviewer capacity, confidentiality, cost and environmental impact. *[Proportionality]* ([RSQKit, G2](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))
 
 </details>
