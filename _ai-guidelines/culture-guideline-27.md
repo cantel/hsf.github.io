@@ -1,6 +1,4 @@
 ---
-# GENERATED from the authors' drafts (27-work-with-colleagues-towards-a-shared-culture.md).
-# Please don't edit by hand: send changes to the authors of this page.
 theme: "ethics-equity"
 theme_title: "Ethics and equity"
 area: "culture"

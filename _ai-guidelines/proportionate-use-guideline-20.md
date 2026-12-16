@@ -1,6 +1,4 @@
 ---
-# GENERATED from the authors' drafts (20-automate-instead-of-regenerating-code.md).
-# Please don't edit by hand: send changes to the authors of this page.
 theme: "environment"
 theme_title: "Environmental sustainability"
 area: "proportionate-use"

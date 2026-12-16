@@ -1,6 +1,4 @@
 ---
-# GENERATED from the authors' drafts (05-keep-non-ai-skills-sharp.md).
-# Please don't edit by hand: send changes to the authors of this page.
 theme: "quality-trust"
 theme_title: "Quality and trust"
 area: "check-and-trust"

@@ -1,6 +1,4 @@
 ---
-# GENERATED from the authors' drafts (10-keep-software-fundamentals.md).
-# Please don't edit by hand: send changes to the authors of this page.
 theme: "skills-careers"
 theme_title: "Skills and careers"
 area: "grow-skills"

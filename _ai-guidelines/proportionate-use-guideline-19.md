@@ -1,6 +1,4 @@
 ---
-# GENERATED from the authors' drafts (19-match-tool-and-model-to-task.md).
-# Please don't edit by hand: send changes to the authors of this page.
 theme: "environment"
 theme_title: "Environmental sustainability"
 area: "proportionate-use"

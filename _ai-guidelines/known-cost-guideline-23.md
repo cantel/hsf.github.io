@@ -1,6 +1,4 @@
 ---
-# GENERATED from the authors' drafts (23-encourage-sustainable-use-in-others.md).
-# Please don't edit by hand: send changes to the authors of this page.
 theme: "environment"
 theme_title: "Environmental sustainability"
 area: "known-cost"

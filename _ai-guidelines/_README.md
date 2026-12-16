@@ -1,8 +1,7 @@
-# Generated files: please don't edit by hand
+# AI-assisted coding guidelines
 
-The guideline files in this folder are generated from the authors' drafts.
-Please send changes to the authors of the page (see `author` in
-projects/ai-assisted-coding-guidelines.md) rather than editing these files,
-so that the drafts and this folder stay in step.
+One file per guideline; edit these files directly. The `order` field sets the
+position on the page. To propose a change, you can also contact the authors of
+the page (see `author` in projects/ai-assisted-coding-guidelines.md).
 
 Jekyll ignores this README because its name starts with an underscore.

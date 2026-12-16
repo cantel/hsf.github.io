@@ -1,6 +1,4 @@
 ---
-# GENERATED from the authors' drafts (28-share-methods-and-resources-openly.md).
-# Please don't edit by hand: send changes to the authors of this page.
 theme: "ethics-equity"
 theme_title: "Ethics and equity"
 area: "culture"

@@ -1,6 +1,4 @@
 ---
-# GENERATED from the authors' drafts (21-know-and-acknowledge-the-cost.md).
-# Please don't edit by hand: send changes to the authors of this page.
 theme: "environment"
 theme_title: "Environmental sustainability"
 area: "known-cost"

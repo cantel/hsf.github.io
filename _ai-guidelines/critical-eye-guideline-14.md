@@ -1,6 +1,4 @@
 ---
-# GENERATED from the authors' drafts (14-build-an-ai-workflow-for-quality.md).
-# Please don't edit by hand: send changes to the authors of this page.
 theme: "skills-careers"
 theme_title: "Skills and careers"
 area: "critical-eye"
