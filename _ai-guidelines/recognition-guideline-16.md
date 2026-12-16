@@ -27,11 +27,11 @@ order: 16
 <details markdown="1">
 <summary><h3>Operational suggestions</h3></summary>
 
-* Keep mentoring and people decisions human: face-to-face time and whiteboarding with newcomers, messages to colleagues written by people, and AI brought in afterwards for implementation and checking. *[Capability preservation · Human accountability]* ([Microsoft, MW1 and MW7, Table II(b)](https://arxiv.org/abs/2611.28996v1))
+* Keep mentoring and people decisions human: Maintain face-to-face time and whiteboard sessions with newcomers, or messages to colleagues written by people. Bring AI in afterwards for implementation and checking. *[Capability preservation · Human accountability]* ([Microsoft, MW1 and MW7, Table II(b)](https://arxiv.org/abs/2611.28996v1))
 * Let people set the direction first. Decide together what to build and why, and then bring in AI to manage the work. *[Human accountability]* ([Microsoft, DP7, Table II(a)](https://arxiv.org/abs/2611.28996v1))
 * Protect project discussion: keep human issues, pull requests and conversations visible, and don't let machine-generated volume bury them. *[Bounded autonomy and control]* ([RSQKit, CC4](https://everse.software/RSQKit/cross_cutting_practices); [RSQKit, Q9](https://everse.software/RSQKit/ci_pr_repository_agents))
 * Use AI as a thought partner to challenge and refine your ideas, and decide yourself. *[Capability preservation · Human accountability]* ([Microsoft, MW4, Table II(b)](https://arxiv.org/abs/2611.28996v1))
-* Use AI coaching to prepare junior colleagues, next to mentoring from people and not instead of it. *[Capability preservation]* ([Microsoft, DV5 and MW7, Table II(a) and II(b)](https://arxiv.org/abs/2611.28996v1))
-* Keep some of the work where you create or investigate, and notice how the shift towards reviewing affects you. *[Capability preservation]* ([RSQKit, G3](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))
+* Use AI coaching to prepare junior colleagues, but don't use it to replace mentoring. *[Capability preservation]* ([Microsoft, DV5 and MW7, Table II(a) and II(b)](https://arxiv.org/abs/2611.28996v1))
+* Keep some of the work in which you are creator or investigator, and be concious of how the shift towards reviewing affects you. *[Capability preservation]* ([RSQKit, G3](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))
 
 </details>

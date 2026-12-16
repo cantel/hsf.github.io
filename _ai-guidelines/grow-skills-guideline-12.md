@@ -6,7 +6,7 @@ area_title: "Grow your skills and judgement, AI or not"
 order: 12
 ---
 
-## Consider checking that you understand what the tool produces, so that you build skills that transfer rather than dependence.
+## Consider checking that you understand what the tool produces, so that you build transferable skills rather than dependence.
 
 *Principles: Capability preservation · Verifiability and independent acceptance · Human accountability*
 
@@ -17,11 +17,10 @@ order: 12
 <details markdown="1">
 <summary><h3>Explanation and reasoning</h3></summary>
 
-* Reviewing plausible output can feel like understanding without being it. A person who only reviews, and no longer creates or investigates, can build false familiarity quickly. ([RSQKit, G3](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))
-* A workflow that turns a researcher into a rubber stamp is not a quality workflow, and switching from creator to reviewer can itself have an impact. ([RSQKit, G3](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))
+* A person who only reviews, and no longer creates or investigates, can build false familiarity quickly. ([RSQKit, G3](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))
 * If you cannot understand the code, documentation or output, you cannot rely on it. ([RSQKit, G3](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))
 * Researchers who do not fully understand AI-generated code can meet a "debugging cliff" when something breaks. ([SSI, section 1](https://www.software.ac.uk/guide/responsible-use-ai-research-software))
-* AI helps you learn when it scaffolds active, hands-on practice and not when it hands over finished answers. ([Microsoft, MW3, Table II(b)](https://arxiv.org/abs/2611.28996v1))
+* AI helps you learn when it scaffolds active hands-on practice, not when it hands over finished answers. ([Microsoft, MW3, Table II(b)](https://arxiv.org/abs/2611.28996v1))
 
 </details>
 
@@ -34,6 +33,6 @@ order: 12
 * Learn by solving real tasks with the AI, and talk ideas through with it as a pair-programming partner, deciding yourself. *[Capability preservation]* ([Microsoft, DV5, Table II(a)](https://arxiv.org/abs/2611.28996v1))
 * Stay a creator as well as a reviewer: write, design or investigate part of the work yourself. *[Capability preservation]* ([RSQKit, G3](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))
 * Keep generated pieces small enough for you to understand. *[Verifiability and independent acceptance · Human accountability]* ([RSQKit, G3](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software); [Microsoft, CC5, Table II(b)](https://arxiv.org/abs/2611.28996v1))
-* Write down what you learn in notes, docs or issues, and don't leave it only in the chat. *[Capability preservation · Transparency, disclosure and provenance]* ([RSQKit, Q6](https://everse.software/RSQKit/repository_aware_assistance))
+* Write down what you learn in notes, docs or issues. *[Capability preservation · Transparency, disclosure and provenance]* ([RSQKit, Q6](https://everse.software/RSQKit/repository_aware_assistance))
 
 </details>

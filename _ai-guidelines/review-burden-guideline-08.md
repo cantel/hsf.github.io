@@ -6,7 +6,7 @@ area_title: "Keep the review burden manageable for humans"
 order: 8
 ---
 
-## Even where software is developed and reviewed by autonomous systems, consider using LLMs to remove technical debt rather than add to it.
+## Be conscious of technical debt, even where software is developed and reviewed by autonomous systems.
 
 *Principles: Verifiability and independent acceptance · Proportionality · Bounded autonomy and control*
 
@@ -31,14 +31,13 @@ order: 8
 <details markdown="1">
 <summary><h3>Operational suggestions</h3></summary>
 
-* Even for fully autonomous development and review, aim to use LLMs to remove technical debt, not add to it. Judge the system by whether the software gets easier to maintain, not by how much it produces. *[Proportionality · Verifiability and independent acceptance]* ([Ten Rules, introduction](https://arxiv.org/html/2510.22254v2#S1); [RSQKit, G3](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))
+* Judge the system by whether the software gets easier to maintain, not by how much it produces. *[Proportionality · Verifiability and independent acceptance]* ([Ten Rules, introduction](https://arxiv.org/html/2510.22254v2#S1); [RSQKit, G3](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))
 * Ask the AI for diagnostic feedback before it changes anything: repeated code, deep nesting, long functions, tight coupling, magic numbers, inconsistent naming. Pick one issue and give a focused objective. *[Bounded autonomy and control · Proportionality]* ([Ten Rules, rule 10](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/quality/rule10.md))
 * Refactor one thing at a time with behaviour-preserving tests in place, and revert changes that break code, slow it down or bring no clear benefit. *[Verifiability and independent acceptance]* ([Ten Rules, rule 10](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/quality/rule10.md); [RSQKit, Q5](https://everse.software/RSQKit/editor_integrated_local_assistant))
 * Ask for the simplest solution: trim unnecessarily complex code and verbose documentation, choose the leanest root-cause fix, and pull the AI back from over-broad changes. *[Proportionality]* ([Microsoft, CC2, Table II(b)](https://arxiv.org/abs/2611.28996v1))
-* Track whether the AI is helping, not how much it produces. Useful questions: how many suggestions are useful after review, how much maintainer time they take, whether they create quality debt, and whether they produce duplicate or low-value activity. *[Verifiability and independent acceptance · Proportionality]* ([RSQKit, Q9](https://everse.software/RSQKit/ci_pr_repository_agents))
+* Track whether the AI is helping, not how much it produces. Useful questions: how much maintainer time they take, whether they create quality debt, and whether they produce duplicate or low-value activity. *[Verifiability and independent acceptance · Proportionality]* ([RSQKit, Q9](https://everse.software/RSQKit/ci_pr_repository_agents))
 * Ask from time to time whether this is still helping, whether the review burden is reasonable, whether the project is easier to understand, and whether a lower-intensity practice would do. *[Proportionality]* ([RSQKit, CC8](https://everse.software/RSQKit/cross_cutting_practices))
 * Where review is automated, rely on independent tests, invariants and reproducible checks, and consider a separate review agent that checks the other agent's work before people look at it. *[Verifiability and independent acceptance]* ([RSQKit, U9](https://everse.software/RSQKit/ai_usecases_across_the_spectrum); [Microsoft, DV4, Table II(a)](https://arxiv.org/abs/2611.28996v1))
 * Keep structural controls in place around autonomous agents, such as branch protection, required reviews and approval gates, so that AI activity can't bypass normal checks. Hold consequential changes for human sign-off. *[Bounded autonomy and control · Human accountability]* ([RSQKit, Q9](https://everse.software/RSQKit/ci_pr_repository_agents); [Microsoft, DV4, Table II(a)](https://arxiv.org/abs/2611.28996v1))
-* Don't let maintenance become churn. If an update or refactor brings no clear benefit or adds unexplained behaviour, keep what you have. *[Proportionality]* ([RSQKit, U7](https://everse.software/RSQKit/ai_usecases_across_the_spectrum))
 
 </details>

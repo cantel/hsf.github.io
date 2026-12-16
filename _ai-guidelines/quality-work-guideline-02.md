@@ -22,7 +22,7 @@ order: 2
 * Planning the project carefully before coding helps both kinds of worker. Coding agents and humans do better work when they know clearly what is being asked.
 * With a plan in hand, you can judge the output, and the AI doesn't fill the gaps with assumptions that are probably wrong for your project. ([Ten Rules, rule 4](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/context/rule4.md))
 * Automation doesn't resolve unclear requirements or design choices. It only implements the uncertainty faster. ([RSQKit, U1](https://everse.software/RSQKit/ai_usecases_across_the_spectrum))
-* Specifications and tests give people and AI tools the same stable target, and keep the intended behaviour separate from the implementation. ([RSQKit, CC2](https://everse.software/RSQKit/cross_cutting_practices))
+* Specifications and tests give people and AI tools the same stable target, and keep the intended behaviour separate from the implementation. ([RSQKit, CC2](https://everse.software/RSQKit/cross_cutting_practices)); [Ten Rules, rule 6](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/testing/rule6.md))
 * Strategic direction and the decision on what to build belong with people. The AI can draft and critique, then take over once those decisions are made. ([Microsoft, DP6 and DP7, Table II(a)](https://arxiv.org/abs/2611.28996v1))
 
 </details>

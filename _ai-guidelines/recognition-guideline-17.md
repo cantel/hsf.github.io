@@ -18,7 +18,7 @@ order: 17
 <summary><h3>Explanation and reasoning</h3></summary>
 
 * The person responsible for a research output has to be able to explain how a generated artefact was checked. ([RSQKit, CC3](https://everse.software/RSQKit/cross_cutting_practices))
-* Human authors answer for the quality, correctness and provenance of their code and results, and "the AI wrote it" is not a defence. ([SSI, conclusions](https://www.software.ac.uk/guide/responsible-use-ai-research-software); [Ten Rules, discussion](https://arxiv.org/html/2510.22254v2#S3.SS0.SSS0.Px1))
+* Human authors need to answer for the quality, correctness and provenance of their code and results, beyond "the AI wrote this". ([SSI, conclusions](https://www.software.ac.uk/guide/responsible-use-ai-research-software); [Ten Rules, discussion](https://arxiv.org/html/2510.22254v2#S3.SS0.SSS0.Px1))
 * Reviewers and editors may find AI-generated code hard to assess, so a clear explanation matters. ([SSI, section 1](https://www.software.ac.uk/guide/responsible-use-ai-research-software))
 * Norms for documenting AI use are still forming. They are expected to cover naming the systems used, describing the prompting approach and documenting validation. ([Ten Rules, discussion](https://arxiv.org/html/2510.22254v2#S3.SS0.SSS0.Px3))
 
@@ -33,6 +33,5 @@ order: 17
 * Practise explaining what changed, why, and how it was checked, to a colleague and to a reviewer who has never seen the code. *[Human accountability · Verifiability and independent acceptance]* ([RSQKit, Q5](https://everse.software/RSQKit/editor_integrated_local_assistant); [RSQKit, CC3](https://everse.software/RSQKit/cross_cutting_practices))
 * Describe the evidence behind your results, such as independent tests, invariants, reference outputs and domain review, and not only that the tests pass. *[Verifiability and independent acceptance]* ([RSQKit, U4](https://everse.software/RSQKit/ai_usecases_across_the_spectrum); [RSQKit, CC2](https://everse.software/RSQKit/cross_cutting_practices))
 * Keep a record as you go of where AI assistance affected analysis code, dependencies, reproducibility or published outputs, so there is something to explain later. *[Transparency, disclosure and provenance]* ([RSQKit, Q3](https://everse.software/RSQKit/conversational_creation_with_zip_files_etc); [RSQKit, CC6](https://everse.software/RSQKit/cross_cutting_practices))
-* Tailor the message to the audience. Use AI to draft versions for different audiences from material you supply, then check them and send them yourself. *[Human accountability]* ([Microsoft, MW1 and MW2, Table II(b)](https://arxiv.org/abs/2611.28996v1))
 
 </details>
