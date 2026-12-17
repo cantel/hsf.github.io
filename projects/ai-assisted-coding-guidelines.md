@@ -72,9 +72,14 @@ layout: plain
   .ai-guidelines summary h3 { display: inline; }
   .ai-guidelines summary { margin: 6px 0; }
   .ai-guidelines details[open] > summary { margin-bottom: 12px; }
+  /* Option A, "titles only" switch (CSS only, no JavaScript): the link to
+     #titles-only makes this div the :target, which hides everything in the
+     preamble and in each guideline except their headings. */
+  #titles-only:target .preamble > :not(h1),
+  #titles-only:target .guideline > :not(h2) { display: none; }
 </style>
 
-<div class="ai-guidelines" markdown="1">
+<div class="ai-guidelines" id="titles-only" markdown="1">
 
 <div class="preamble" markdown="1">
 
@@ -94,6 +99,8 @@ The guidelines in each topical area can be used directly as well, but it is up t
   The guidelines, grouped by topical area, from _ai-guidelines/.
   Those files are generated from the authors' drafts: see _ai-guidelines/_README.md.
 {% endcomment %}
+Show: [titles only](#titles-only) · [full text](#)
+
 {% include ai-guidelines.html %}
 
 </div>
