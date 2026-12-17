@@ -9,14 +9,14 @@ area_title: "More quality work, not more code"
 
 *Principles: Human accountability · Verifiability and independent acceptance · Bounded autonomy and control*
 
-### Examples of aims for this guideline
+### Example aims for this guideline
 
 * Develop or refactor code with LLMs so that it carries less technical debt, not more.
 * Speed up work you could confidently do yourself but that would take a lot of time.
 * Improve documentation.
 
 <details markdown="1">
-<summary><h3>Explanation and reasoning</h3></summary>
+<summary><h3>Reasoning</h3></summary>
 
 * Planning the project carefully before coding helps both kinds of worker. Coding agents and humans do better work when they know clearly what is being asked.
 * With a plan in hand, you can judge the output, and the AI doesn't fill the gaps with assumptions that are probably wrong for your project. ([Ten Rules, rule 4](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/context/rule4.md))
@@ -27,7 +27,7 @@ area_title: "More quality work, not more code"
 </details>
 
 <details markdown="1">
-<summary><h3>Operational suggestions</h3></summary>
+<summary><h3>Suggestions</h3></summary>
 
 * Set out the plan before coding starts: what the software must do, constraints, edge cases, success criteria, and how it fits with what already exists. *[Human accountability · Verifiability and independent acceptance]* ([Ten Rules, rule 4](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/context/rule4.md); [RSQKit, U1](https://everse.software/RSQKit/ai_usecases_across_the_spectrum))
 * Start from the work, not the tool. Decide what you want to achieve first, then pick the lowest AI intensity that still fits. *[Proportionality]* ([RSQKit, G3](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))

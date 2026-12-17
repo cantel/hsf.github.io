@@ -9,13 +9,13 @@ area_title: "Keep the review burden manageable for humans"
 
 *Principles: Bounded autonomy and control · Verifiability and independent acceptance*
 
-### Examples of aims for this guideline
+### Example aims for this guideline
 
 * Keep the review burden of AI-assisted work manageable for the people who have to review it.
 * Keep reviewers able to understand and accept changes with confidence.
 
 <details markdown="1">
-<summary><h3>Explanation and reasoning</h3></summary>
+<summary><h3>Reasoning</h3></summary>
 
 * Broad requests produce several changes at once that you cannot evaluate. When something fails, nobody knows which change caused it. ([Ten Rules, rule 10](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/quality/rule10.md))
 * If you cannot understand a generated artefact, you cannot rely on it, so it has to be small enough to review. The larger the change, the harder it is to check scientific assumptions, units, thresholds and data handling. ([RSQKit, G3](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software); [RSQKit, Q8](https://everse.software/RSQKit/managed_or_cloud_coding_agents))
@@ -26,7 +26,7 @@ area_title: "Keep the review burden manageable for humans"
 </details>
 
 <details markdown="1">
-<summary><h3>Operational suggestions</h3></summary>
+<summary><h3>Suggestions</h3></summary>
 
 * Use a version control system and work in incremental changes. Avoid pull requests that are too large, but don't stray the other way, with too many small changes landing at once. *[Bounded autonomy and control · Verifiability and independent acceptance]* ([RSQKit, Q5](https://everse.software/RSQKit/editor_integrated_local_assistant); [Ten Rules, rule 10](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/quality/rule10.md); [RSQKit, CC4](https://everse.software/RSQKit/cross_cutting_practices))
 * Ask for focused changes, one objective at a time, and avoid broad prompts such as "refactor this code" without explicit guidance. Say which refactor you want, or ask the AI to propose strategies first and choose one yourself. *[Bounded autonomy and control]* ([Ten Rules, rule 10](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/quality/rule10.md); [RSQKit, G3](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))

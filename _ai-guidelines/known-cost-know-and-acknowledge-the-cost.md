@@ -9,13 +9,13 @@ area_title: "Use AI at a cost you know and can justify"
 
 *Principles: Sustainability · Transparency, disclosure and provenance*
 
-### Examples of aims for this guideline
+### Example aims for this guideline
 
 * Be informed of the environmental and social costs of AI tools. 
 * Be ready to justify these costs, when you use AI.
 
 <details markdown="1">
-<summary><h3>Explanation and reasoning</h3></summary>
+<summary><h3>Reasoning</h3></summary>
 
 * Training and running large language models uses energy and natural resources, which raises sustainability concerns. ([SSI, section 1](https://www.software.ac.uk/guide/responsible-use-ai-research-software))
 * The cost goes beyond energy: there is an environmental cost of training and running large models, and there are open legal and ethical questions and several other concerns to be recognised.([Ten Rules, discussion](https://arxiv.org/html/2510.22254v2#S3.SS0.SSS0.Px1))
@@ -25,7 +25,7 @@ area_title: "Use AI at a cost you know and can justify"
 </details>
 
 <details markdown="1">
-<summary><h3>Operational suggestions</h3></summary>
+<summary><h3>Suggestions</h3></summary>
 
 * Acknowledge the environmental and social cost of LLMs and AI tools in your work. *[Transparency, disclosure and provenance · Sustainability · Equity and access]* ([Ten Rules, discussion](https://arxiv.org/html/2510.22254v2#S3.SS0.SSS0.Px1); [SSI, section 1](https://www.software.ac.uk/guide/responsible-use-ai-research-software); [SSI stack, sections 1 and 2](https://www.software.ac.uk/guide/responsible-stack-edi-green-computing-and-ai)); [HSF Seminar on Assessing and Mitigating Sustainable Costs of Frontier AI](https://indico.cern.ch/event/1689368/))
 * Favour tools that disclose their environmental impact openly, together with how they measured it. *[Transparency, disclosure and provenance · Sustainability]*

@@ -9,12 +9,12 @@ area_title: "Stay recognised and employable, AI or not"
 
 *Principles: Capability preservation · Human accountability · Bounded autonomy and control*
 
-### Examples of aims for this guideline
+### Example aims for this guideline
 
 * Stay recognised and employable regardless of how much you use AI coding tools.
 
 <details markdown="1">
-<summary><h3>Explanation and reasoning</h3></summary>
+<summary><h3>Reasoning</h3></summary>
 
 * Limiting AI's role in mentoring protects the development of both mentor and mentee, and the transfer of tacit knowledge. ([Microsoft, MW7, Table II(b)](https://arxiv.org/abs/2611.28996v1))
 * Strategic vision, stakeholder alignment and human-relational work are areas where AI's role is best limited. ([Microsoft, DP7, Table II(a)](https://arxiv.org/abs/2611.28996v1))
@@ -24,7 +24,7 @@ area_title: "Stay recognised and employable, AI or not"
 </details>
 
 <details markdown="1">
-<summary><h3>Operational suggestions</h3></summary>
+<summary><h3>Suggestions</h3></summary>
 
 * Keep mentoring and people decisions human: Maintain face-to-face time and whiteboard sessions with newcomers, or messages to colleagues written by people. Bring AI in afterwards for implementation and checking. *[Capability preservation · Human accountability]* ([Microsoft, MW1 and MW7, Table II(b)](https://arxiv.org/abs/2611.28996v1))
 * Let people set the direction first. Decide together what to build and why, and then bring in AI to manage the work. *[Human accountability]* ([Microsoft, DP7, Table II(a)](https://arxiv.org/abs/2611.28996v1))

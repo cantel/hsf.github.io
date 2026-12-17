@@ -9,13 +9,13 @@ area_title: "Stay recognised and employable, AI or not"
 
 *Principles: Transparency, disclosure and provenance · Human accountability · Verifiability and independent acceptance · Equity and access*
 
-### Examples of aims for this guideline
+### Example aims for this guideline
 
 * Stay recognised and employable regardless of how much you use AI coding tools.
 * Increase understanding of how results are obtained, as there are several ways to do so using AI assistance.
 
 <details markdown="1">
-<summary><h3>Explanation and reasoning</h3></summary>
+<summary><h3>Reasoning</h3></summary>
 
 * The person responsible for a research output has to be able to explain how a generated artefact was checked. ([RSQKit, CC3](https://everse.software/RSQKit/cross_cutting_practices))
 * Human authors need to answer for the quality, correctness and provenance of their code and results, beyond "the AI wrote this". ([SSI, conclusions](https://www.software.ac.uk/guide/responsible-use-ai-research-software); [Ten Rules, discussion](https://arxiv.org/html/2510.22254v2#S3.SS0.SSS0.Px1))
@@ -27,7 +27,7 @@ area_title: "Stay recognised and employable, AI or not"
 </details>
 
 <details markdown="1">
-<summary><h3>Operational suggestions</h3></summary>
+<summary><h3>Suggestions</h3></summary>
 
 * Say in the methods of a paper which AI systems and tools were used, how they were prompted and how you validated the output. *[Transparency, disclosure and provenance]* ([RSE-AI statement, Sustainability and transparency matter more than ever](https://github.com/Academic-Data-Science-Alliance/rse-ai-position-statement/blob/main/RSE-AI-Final_Statement.md); [Ten Rules, discussion](https://arxiv.org/html/2510.22254v2#S3.SS0.SSS0.Px3))
 * Disclose LLM use in the README and at the top of the relevant modules. For a journal submission, describe in the cover letter and the relevant sections how generative AI was used and what human review took place. *[Transparency, disclosure and provenance · Human accountability]* ([SSI, conclusions](https://www.software.ac.uk/guide/responsible-use-ai-research-software))

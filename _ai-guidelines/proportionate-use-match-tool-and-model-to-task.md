@@ -9,13 +9,13 @@ area_title: "Use AI in proportion to your needs"
 
 *Principles: Proportionality · Sustainability*
 
-### Examples of aims for this guideline
+### Example aims for this guideline
 
 * Use AI in proportion to your needs.
 * Use what is enough for the job.
 
 <details markdown="1">
-<summary><h3>Explanation and reasoning</h3></summary>
+<summary><h3>Reasoning</h3></summary>
 
 * Training and running large language models uses a lot of energy, which raises sustainability concerns. ([SSI, section 1](https://www.software.ac.uk/guide/responsible-use-ai-research-software))
 * A smaller model that meets the need uses less energy, and leaner systems stay open to institutions with fewer resources. ([SSI stack, sections 1 and 2](https://www.software.ac.uk/guide/responsible-stack-edi-green-computing-and-ai))
@@ -27,7 +27,7 @@ area_title: "Use AI in proportion to your needs"
 </details>
 
 <details markdown="1">
-<summary><h3>Operational suggestions</h3></summary>
+<summary><h3>Suggestions</h3></summary>
 
 * Match the tool to the task: a chat for exploring a problem, an editor assistant for changes inside existing code, an agent for a well-specified and isolated piece of work. *[Proportionality · Sustainability]* ([Ten Rules, rule 3](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/prep/rule3.md)) ([RSQKit, CC8](https://everse.software/RSQKit/cross_cutting_practices); [RSQKit, G3](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))
 * Match the model to the task. Several tasks don't need very large models, so try the smallest one that meets the need, and write down why you chose it. *[Proportionality · Sustainability · Equity and access]* ([SSI stack, sections 1 and 3](https://www.software.ac.uk/guide/responsible-stack-edi-green-computing-and-ai))

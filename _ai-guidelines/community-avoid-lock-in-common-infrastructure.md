@@ -9,7 +9,7 @@ area_title: "Bring the community forward, together"
 
 *Principles: Equity and access · Bounded autonomy and control· Proportionality*
 
-### Examples of aims for this guideline
+### Example aims for this guideline
 
 * Bring the community forward, together, as equitably as possible.
 * Avoid financial risks from lock-in with individual commercial providers.
@@ -17,7 +17,7 @@ area_title: "Bring the community forward, together"
 * Aim for a "democratisation" of access to LLMs that are fit for purpose, by finding what is fit for the task and investing time and effort in sustainable solutions.
 
 <details markdown="1">
-<summary><h3>Explanation and reasoning</h3></summary>
+<summary><h3>Reasoning</h3></summary>
 
 * If you have to change the provider of your coding tools (e.g. because your lab/university is changing contracts, or implementing a new platform), you want the process to be as painless as possible.
 * A smaller/cheaper model that meets the need also generally uses less energy (with caveats!), so the same choice can fit both access and sustainability. ([SSI stack, sections 1 and 3](https://www.software.ac.uk/guide/responsible-stack-edi-green-computing-and-ai))
@@ -30,7 +30,7 @@ area_title: "Bring the community forward, together"
 </details>
 
 <details markdown="1">
-<summary><h3>Operational suggestions</h3></summary>
+<summary><h3>Suggestions</h3></summary>
 
 * Keep your context, instructions and skills in plain files in the project, not only in one tool's memory, so you know where they are and can control them if you change tool. *[Bounded autonomy and control · Equity and access]* ([Ten Rules, rule 5](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/context/rule5.md); [RSQKit, G3](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software); [Microsoft, DV1, Table II(a)](https://arxiv.org/abs/2611.28996v1))
 * Avoid lock-in with one provider, and advocate for common, accessible infrastructure. *[Equity and access · Bounded autonomy and control]*

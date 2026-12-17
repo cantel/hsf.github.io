@@ -9,13 +9,13 @@ area_title: "Use AI in proportion to your needs"
 
 *Principles: Sustainability · Verifiability and independent acceptance · Proportionality*
 
-### Examples of aims for this guideline
+### Example aims for this guideline
 
 * Use LLMs in a more sustainable way.
 * Use LLMs in a way that is easier to verify.
 
 <details markdown="1">
-<summary><h3>Explanation and reasoning</h3></summary>
+<summary><h3>Reasoning</h3></summary>
 
 * An LLM is a probabilistic tool and can give different answers to the same request. Code generated afresh each time is a new thing to check each time. ([RSQKit, G2](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))
 * When code may be rewritten or regenerated, tests and specifications are important to keep constant to ensure the desired behaviour is maintained. ([RSQKit, CC2](https://everse.software/RSQKit/cross_cutting_practices))
@@ -26,7 +26,7 @@ area_title: "Use AI in proportion to your needs"
 </details>
 
 <details markdown="1">
-<summary><h3>Operational suggestions</h3></summary>
+<summary><h3>Suggestions</h3></summary>
 
 * Ask the LLM to write a script, workflow or skill for a task you repeat, then run that, rather than asking it to produce the result or similar code on the fly each time. *[Sustainability · Verifiability and independent acceptance]* ([RSQKit, U8](https://everse.software/RSQKit/ai_usecases_across_the_spectrum); [Microsoft, DV1, Table II(a)](https://arxiv.org/abs/2611.28996v1))
 * Start with conventional automation, such as scripts, CI and scheduled jobs, and keep agents for problems these don't already solve. *[Proportionality · Sustainability]* ([RSQKit, U8](https://everse.software/RSQKit/ai_usecases_across_the_spectrum))

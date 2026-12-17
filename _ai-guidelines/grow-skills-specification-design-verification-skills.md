@@ -9,12 +9,12 @@ area_title: "Grow your skills and judgement, AI or not"
 
 *Principles: Capability preservation · Verifiability and independent acceptance · Human accountability*
 
-### Examples of aims for this guideline
+### Example aims for this guideline
 
 * Develop your skills and judgement even when you use AI coding tools.
 
 <details markdown="1">
-<summary><h3>Explanation and reasoning</h3></summary>
+<summary><h3>Reasoning</h3></summary>
 
 * Automation does not resolve unclear requirements or design choices. It only implements the uncertainty faster. ([RSQKit, U1](https://everse.software/RSQKit/ai_usecases_across_the_spectrum))
 * As AI intensity rises, evaluation leans on independent tests, invariants and reproducible checks, which take expertise to design and to read for weak evidence. ([RSQKit, U9](https://everse.software/RSQKit/ai_usecases_across_the_spectrum))
@@ -24,7 +24,7 @@ area_title: "Grow your skills and judgement, AI or not"
 </details>
 
 <details markdown="1">
-<summary><h3>Operational suggestions</h3></summary>
+<summary><h3>Suggestions</h3></summary>
 
 * Practise writing the specification yourself before you prompt: inputs, outputs, constraints, edge cases and success criteria. *[Capability preservation · Human accountability]* ([Ten Rules, rule 4](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/context/rule4.md); [RSQKit, U1](https://everse.software/RSQKit/ai_usecases_across_the_spectrum))
 * Practise design: ask the AI for several options with trade-offs, and ask it to critique your draft design for gaps and unstated assumptions. Then choose yourself. *[Capability preservation · Human accountability]* ([Microsoft, DP2, Table II(a)](https://arxiv.org/abs/2611.28996v1); [RSQKit, U1](https://everse.software/RSQKit/ai_usecases_across_the_spectrum))

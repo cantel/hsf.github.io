@@ -9,13 +9,13 @@ area_title: "Keep the review burden manageable for humans"
 
 *Principles: Human accountability · Verifiability and independent acceptance · Transparency, disclosure and provenance*
 
-### Examples of aims for this guideline
+### Example aims for this guideline
 
 * Keep the review burden of AI-assisted work manageable for the people who have to review it.
 * Keep reviewers able to understand and accept changes with confidence.
 
 <details markdown="1">
-<summary><h3>Explanation and reasoning</h3></summary>
+<summary><h3>Reasoning</h3></summary>
 
 * A generated branch, patch or pull request is a candidate contribution, not an accepted one. The question is whether a person understands it, accepts it and can explain why it is correct. ([RSQKit, CC3](https://everse.software/RSQKit/cross_cutting_practices))
 * Plausible, familiar-looking work can still be wrong, so it deserves the same critical review as work from outside the project team. ([RSQKit, Q8](https://everse.software/RSQKit/managed_or_cloud_coding_agents))
@@ -26,7 +26,7 @@ area_title: "Keep the review burden manageable for humans"
 </details>
 
 <details markdown="1">
-<summary><h3>Operational suggestions</h3></summary>
+<summary><h3>Suggestions</h3></summary>
 
 * Hold yourself and others to the same standard as before Gen-AI: as a developer, be able to explain what you submit. *[Human accountability]* ([RSQKit, CC3](https://everse.software/RSQKit/cross_cutting_practices); [RSQKit, Q5](https://everse.software/RSQKit/editor_integrated_local_assistant))
 * Follow the same basic practices for pull requests as before Gen-AI:

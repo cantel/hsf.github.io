@@ -9,13 +9,13 @@ area_title: "Stay able to check and trust your code and results"
 
 *Principles: Transparency, disclosure and provenance · Human accountability · Bounded autonomy and control*
 
-### Examples of aims for this guideline
+### Example aims for this guideline
 
 * Be able to check the quality of code written with AI.
 * Be able to trust the results that code produces.
 
 <details markdown="1">
-<summary><h3>Explanation and reasoning</h3></summary>
+<summary><h3>Reasoning</h3></summary>
 
 * Once AI tools can act, review is not only about the code. You may need to check what the tool did: files read or changed, commands and tests run, data and services accessed, branches, commits or pull requests created, the assumptions behind them, and what it did not verify. ([RSQKit, CC6](https://everse.software/RSQKit/cross_cutting_practices))
 * Passing tests show that an agent acted, not that the result is right. An agent can make tests pass by weakening them or changing fixtures, which only a record of its actions will show. ([RSQKit, Q7](https://everse.software/RSQKit/constrained_local_tool_using_agents))
@@ -27,7 +27,7 @@ area_title: "Stay able to check and trust your code and results"
 </details>
 
 <details markdown="1">
-<summary><h3>Operational suggestions</h3></summary>
+<summary><h3>Suggestions</h3></summary>
 
 * Keep an auditable trail for coding agents. [Link to the how-to: to add] *[Transparency, disclosure and provenance · Human accountability]* ([RSQKit, CC6](https://everse.software/RSQKit/cross_cutting_practices); [RSQKit, Q7](https://everse.software/RSQKit/constrained_local_tool_using_agents))
 * Keep command output and tool transcripts where practical. They are part of the trail for what happened. *[Transparency, disclosure and provenance]* ([RSQKit, Q7](https://everse.software/RSQKit/constrained_local_tool_using_agents))
