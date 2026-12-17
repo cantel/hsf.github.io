@@ -99,7 +99,7 @@ The guidelines in each topical area can be used directly as well, but it is up t
   The guidelines, grouped by topical area, from _ai-guidelines/.
   Those files are generated from the authors' drafts: see _ai-guidelines/_README.md.
 {% endcomment %}
-Show: [titles only](#titles-only) · [full text](#)
+Show: [titles only](#titles-only) · [full text](#preamble)
 
 {% include ai-guidelines.html %}
 

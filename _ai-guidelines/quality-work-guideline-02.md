@@ -6,7 +6,7 @@ area_title: "More quality work, not more code"
 order: 2
 ---
 
-## A thorough plan pays off: coding agents and people alike work better under clear instructions.
+## Plan thoroughly: coding agents and people alike work better under clear instructions.
 
 *Principles: Human accountability · Verifiability and independent acceptance · Bounded autonomy and control*
 

@@ -6,7 +6,7 @@ area_title: "More quality work, not more code"
 order: 3
 ---
 
-## Carefully consider what you put into the LLM's knowledge context: Not too little, not too much.
+## Choose carefully what you put into the LLM's knowledge context: not too little, not too much.
 
 *Principles: Verifiability and independent acceptance · Proportionality · Sustainability*
 

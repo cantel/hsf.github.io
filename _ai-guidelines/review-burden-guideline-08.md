@@ -6,7 +6,7 @@ area_title: "Keep the review burden manageable for humans"
 order: 8
 ---
 
-## Be conscious of technical debt, even where software is developed and reviewed by autonomous systems.
+## Watch for technical debt, even where autonomous systems develop and review the software.
 
 *Principles: Verifiability and independent acceptance · Proportionality · Bounded autonomy and control*
 

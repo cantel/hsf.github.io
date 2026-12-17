@@ -6,7 +6,7 @@ area_title: "Stay recognised and employable, AI or not"
 order: 18
 ---
 
-## Consider highlighting the human contributions in your software work.
+## Highlight the human contributions in your software work.
 
 *Principles: Transparency, disclosure and provenance · Human accountability · Capability preservation*
 

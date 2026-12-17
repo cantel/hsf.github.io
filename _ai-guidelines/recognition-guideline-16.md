@@ -6,7 +6,7 @@ area_title: "Stay recognised and employable, AI or not"
 order: 16
 ---
 
-## Consider investing in collaboration and personal growth too: mentoring, discussion and judgement stay with people.
+## Invest in collaboration and personal growth too: mentoring, discussion and judgement stay with people.
 
 *Principles: Capability preservation · Human accountability · Bounded autonomy and control*
 

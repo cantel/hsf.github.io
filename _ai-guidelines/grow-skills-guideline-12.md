@@ -6,7 +6,7 @@ area_title: "Grow your skills and judgement, AI or not"
 order: 12
 ---
 
-## Consider checking that you understand what the tool produces, so that you build transferable skills rather than dependence.
+## Check that you understand what the tool produces, so that you build transferable skills rather than dependence.
 
 *Principles: Capability preservation · Verifiability and independent acceptance · Human accountability*
 

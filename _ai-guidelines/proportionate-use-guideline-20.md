@@ -6,7 +6,7 @@ area_title: "Use AI in proportion to your needs"
 order: 20
 ---
 
-## Consider using LLMs to help build automation, such as scripts and workflows, rather than asking them to generate similar code on the fly each time.
+## Use LLMs to help build automation, such as scripts and workflows, rather than asking them to generate similar code on the fly each time.
 
 *Principles: Sustainability · Verifiability and independent acceptance · Proportionality*
 

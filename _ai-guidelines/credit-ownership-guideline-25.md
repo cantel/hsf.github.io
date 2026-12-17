@@ -6,7 +6,7 @@ area_title: "Preserve credit and ownership"
 order: 25
 ---
 
-## Ensure existing work is credited to the humans who made it, and that credit for people's creativity (including yours) stays visible when you use GenAI.
+## Credit existing work to the humans who made it, and keep credit for people's creativity (including yours) visible when you use GenAI.
 
 *Principles: Transparency, disclosure and provenance · Human accountability*
 

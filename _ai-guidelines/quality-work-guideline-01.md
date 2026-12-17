@@ -7,7 +7,7 @@ area_title: "Get more quality work done"
 order: 1
 ---
 
-## Context and intent should be supplied in your prompts and documentation by you, and made clear to both humans and coding agents.
+## Supply the context and intent in your prompts and documentation yourself, and make them clear to both humans and coding agents.
 
 *Principles: Human accountability · Verifiability and independent acceptance · Transparency, disclosure and provenance · Capability preservation*
 

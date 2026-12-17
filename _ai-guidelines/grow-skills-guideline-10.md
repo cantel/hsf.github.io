@@ -6,7 +6,7 @@ area_title: "Grow your skills and judgement, AI or not"
 order: 10
 ---
 
-## Consider treating AI tools as something you add to your software fundamentals, not replace them.
+## Treat AI tools as an addition to your software fundamentals, not a replacement for them.
 
 *Principles: Capability preservation · Human accountability · Proportionality*
 

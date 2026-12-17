@@ -6,7 +6,7 @@ area_title: "More quality work, not more code"
 order: 4
 ---
 
-## Designing robust tests before you code helps verification keep pace with the code.
+## Design robust tests before you code, so that verification keeps pace with the code.
 
 *Principles: Verifiability and independent acceptance · Human accountability · Bounded autonomy and control*
 

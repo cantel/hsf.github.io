@@ -6,7 +6,7 @@ area_title: "Stay able to check and trust your code and results"
 order: 5
 ---
 
-## Consider setting time aside to keep your non-AI skills sharp: they are what you judge AI output with.
+## Set time aside to keep your non-AI skills sharp: they are what you judge AI output with.
 
 *Principles: Capability preservation · Verifiability and independent acceptance · Human accountability*
 

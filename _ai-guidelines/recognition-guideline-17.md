@@ -6,7 +6,7 @@ area_title: "Stay recognised and employable, AI or not"
 order: 17
 ---
 
-## Consider sharing and explaining how your results were obtained and checked.
+## Share and explain how you obtained and checked your results.
 
 *Principles: Transparency, disclosure and provenance · Human accountability · Verifiability and independent acceptance · Equity and access*
 

@@ -6,7 +6,7 @@ area_title: "Keep a critical eye on AI for coding"
 order: 14
 ---
 
-## Consider building up a personal AI workflow that directly embeds quality and trust guidelines.
+## Build up a personal AI workflow that directly embeds quality and trust guidelines.
 
 *Principles: Bounded autonomy and control · Verifiability and independent acceptance · Proportionality*
 

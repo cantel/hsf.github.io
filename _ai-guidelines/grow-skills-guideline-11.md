@@ -6,7 +6,7 @@ area_title: "Grow your skills and judgement, AI or not"
 order: 11
 ---
 
-## Consider building your specification, design and verification skills: they are where your judgement counts most when AI writes the code.
+## Build your specification, design and verification skills: they are where your judgement counts most when AI writes the code.
 
 *Principles: Capability preservation · Verifiability and independent acceptance · Human accountability*
 

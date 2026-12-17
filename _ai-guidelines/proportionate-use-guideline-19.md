@@ -6,7 +6,7 @@ area_title: "Use AI in proportion to your needs"
 order: 19
 ---
 
-## Consider matching the tool, and the model inside it, to what the task needs and no more.
+## Match the tool, and the model inside it, to what the task needs and no more.
 
 *Principles: Proportionality · Sustainability*
 

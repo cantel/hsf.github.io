@@ -6,7 +6,7 @@ area_title: "Keep the review burden manageable for humans"
 order: 9
 ---
 
-## Consider working under version control with one objective at a time: Keep changes not too large but also not too many.
+## Work under version control with one objective at a time: Keep changes not too large but also not too many.
 
 *Principles: Bounded autonomy and control · Verifiability and independent acceptance*
 

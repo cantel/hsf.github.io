@@ -6,7 +6,7 @@ area_title: "Stay recognised and employable, AI or not"
 order: 15
 ---
 
-## Consider keeping both your domain knowledge and your coding skills up to standard: together they are what lets you judge scientific code.
+## Keep both your domain knowledge and your coding skills up to standard: together they are what lets you judge scientific code.
 
 *Principles: Verifiability and independent acceptance · Human accountability · Capability preservation*
 

@@ -6,7 +6,7 @@ area_title: "Stay able to check and trust your code and results"
 order: 6
 ---
 
-## Consider keeping an auditable trail of what your coding agents do, so you can later explain how a result came about.
+## Keep an auditable trail of what your coding agents do, so you can later explain how a result came about.
 
 *Principles: Transparency, disclosure and provenance · Human accountability · Bounded autonomy and control*
 
