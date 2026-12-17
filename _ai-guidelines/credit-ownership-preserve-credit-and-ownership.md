@@ -3,7 +3,6 @@ theme: "ethics-equity"
 theme_title: "Ethics and equity"
 area: "credit-ownership"
 area_title: "Preserve credit and ownership"
-order: 25
 ---
 
 ## Credit existing work to the humans who made it, and keep credit for people's creativity (including yours) visible when you use GenAI.

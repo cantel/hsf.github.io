@@ -3,7 +3,6 @@ theme: "ethics-equity"
 theme_title: "Ethics and equity"
 area: "community"
 area_title: "Bring the community forward, together"
-order: 24
 ---
 
 ## Prefer tools that others can afford and that you can easily leave

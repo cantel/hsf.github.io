@@ -3,7 +3,6 @@ theme: "quality-trust"
 theme_title: "Quality and trust"
 area: "check-and-trust"
 area_title: "Stay able to check and trust your code and results"
-order: 5
 ---
 
 ## Set time aside to keep your non-AI skills sharp: they are what you judge AI output with.

@@ -3,7 +3,6 @@ theme: "skills-careers"
 theme_title: "Skills and careers"
 area: "recognition"
 area_title: "Stay recognised and employable, AI or not"
-order: 18
 ---
 
 ## Highlight the human contributions in your software work.

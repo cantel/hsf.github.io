@@ -1,10 +1,22 @@
 {% comment %}
   Lists all AI-assisted coding guidelines (files in _ai-guidelines/), grouped
-  by theme, then by topical area. Themes, areas and guidelines appear in order
-  of the guidelines' `order` numbers. The files are generated from the
-  authors' drafts.
+  by theme, then by topical area. The order comes from `guideline_order` on the
+  page that includes this file: one file name (without .md) per line.
+  Guideline files missing from that list are shown at the end.
 {% endcomment %}
-{% assign guidelines = site.ai-guidelines | sort: "order" %}
+{% assign names = guideline_order | newline_to_br | split: "<br />" %}
+{% assign guidelines = "" | split: "" %}
+{% for name in names %}
+{% assign slug = name | strip %}
+{% if slug != "" %}
+{% for doc in site.ai-guidelines %}
+{% if doc.slug == slug %}{% assign guidelines = guidelines | push: doc %}{% endif %}
+{% endfor %}
+{% endif %}
+{% endfor %}
+{% for doc in site.ai-guidelines %}
+{% unless guidelines contains doc %}{% assign guidelines = guidelines | push: doc %}{% endunless %}
+{% endfor %}
 {% assign themes = guidelines | map: "theme" | uniq %}
 {% for theme in themes %}
 {% assign in_theme = guidelines | where: "theme", theme %}

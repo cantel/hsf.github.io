@@ -3,7 +3,6 @@ theme: "skills-careers"
 theme_title: "Skills and careers"
 area: "grow-skills"
 area_title: "Grow your skills and judgement, AI or not"
-order: 10
 ---
 
 ## Treat AI tools as an addition to your software fundamentals, not a replacement for them.

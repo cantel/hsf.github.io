@@ -3,7 +3,6 @@ theme: "skills-careers"
 theme_title: "Skills and careers"
 area: "critical-eye"
 area_title: "Keep a critical eye on AI for coding"
-order: 14
 ---
 
 ## Build up a personal AI workflow that directly embeds quality and trust guidelines.

@@ -128,6 +128,35 @@ These are:
 {% endcomment %}
 Show: [titles only](#titles-only) · [full text](#preamble)
 
+{% comment %} Order of the guidelines on this page: one file from _ai-guidelines/ per line
+   (name without .md). To reorder, move a line. {% endcomment %}
+{% capture guideline_order %}
+quality-work-architect-context-and-intent
+quality-work-thorough-project-planning
+quality-work-augment-llm-knowledge
+quality-work-design-tests-before-coding
+check-and-trust-keep-non-ai-skills-sharp
+check-and-trust-audit-trail-for-coding-agents
+review-burden-explain-what-you-submit
+review-burden-remove-technical-debt-not-add
+review-burden-small-incremental-changes
+grow-skills-keep-software-fundamentals
+grow-skills-specification-design-verification-skills
+grow-skills-understand-what-the-tool-produces
+critical-eye-learn-the-tools-from-evidence
+critical-eye-build-an-ai-workflow-for-quality
+recognition-domain-knowledge-and-coding-skills
+recognition-soft-and-collaborative-skills
+recognition-communicate-quality-and-trust
+recognition-highlight-domain-expertise
+proportionate-use-match-tool-and-model-to-task
+proportionate-use-automate-instead-of-regenerating-code
+known-cost-know-and-acknowledge-the-cost
+known-cost-estimate-and-disclose-the-footprint
+community-avoid-lock-in-common-infrastructure
+credit-ownership-preserve-credit-and-ownership
+culture-work-with-colleagues-towards-a-shared-culture
+{% endcapture %}
 {% include ai-guidelines.html %}
 
 <div class="references" markdown="1">

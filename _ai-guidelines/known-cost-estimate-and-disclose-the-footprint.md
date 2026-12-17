@@ -3,7 +3,6 @@ theme: "environment"
 theme_title: "Environmental sustainability"
 area: "known-cost"
 area_title: "Use AI at a cost you know and can justify"
-order: 22
 ---
 
 ## Estimate the energy and carbon of your AI-assisted coding, and share how you did it, which model and hardware were involved, and what you did to save energy.

@@ -3,7 +3,6 @@ theme: "skills-careers"
 theme_title: "Skills and careers"
 area: "critical-eye"
 area_title: "Keep a critical eye on AI for coding"
-order: 13
 ---
 
 ## Learn how GenAI coding tools work, and what they do well and badly, from evidence rather than hype or popularity.

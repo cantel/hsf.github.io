@@ -3,7 +3,6 @@ theme: "ethics-equity"
 theme_title: "Ethics and equity"
 area: "culture"
 area_title: "Build the culture and work environment"
-order: 27
 ---
 
 ## Build your project's AI culture together (disagreements included)

@@ -3,7 +3,6 @@ theme: "quality-trust"
 theme_title: "Quality and trust"
 area: "check-and-trust"
 area_title: "Stay able to check and trust your code and results"
-order: 6
 ---
 
 ## Keep an auditable trail of what your coding agents do, so you can later explain how a result came about.

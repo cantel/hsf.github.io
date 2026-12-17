@@ -3,7 +3,6 @@ theme: "quality-trust"
 theme_title: "Quality and trust"
 area: "quality-work"
 area_title: "More quality work, not more code"
-order: 3
 ---
 
 ## Choose carefully what you put into the LLM's knowledge context: not too little, not too much.

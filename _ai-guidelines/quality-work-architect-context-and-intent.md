@@ -1,10 +1,9 @@
 ---
-# Edited by hand (manual pass), starting from the authors' draft (01-architect-context-and-intent.md).
+# Edited by hand (manual pass), starting from the authors' draft.
 theme: "quality-trust"
 theme_title: "Quality and trust"
 area: "quality-work"
 area_title: "Get more quality work done"
-order: 1
 ---
 
 ## Supply the context and intent in your prompts and documentation yourself, and make them clear to both humans and coding agents.

@@ -3,7 +3,6 @@ theme: "skills-careers"
 theme_title: "Skills and careers"
 area: "grow-skills"
 area_title: "Grow your skills and judgement, AI or not"
-order: 12
 ---
 
 ## Check that you understand what the tool produces, so that you build transferable skills rather than dependence.

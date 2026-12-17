@@ -3,7 +3,6 @@ theme: "environment"
 theme_title: "Environmental sustainability"
 area: "known-cost"
 area_title: "Use AI at a cost you know and can justify"
-order: 21
 ---
 
 ## Given that AI tools have an environmental and social cost, use AI tools in ways that you can justify. 

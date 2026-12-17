@@ -3,7 +3,6 @@ theme: "skills-careers"
 theme_title: "Skills and careers"
 area: "recognition"
 area_title: "Stay recognised and employable, AI or not"
-order: 17
 ---
 
 ## Share and explain how you obtained and checked your results.

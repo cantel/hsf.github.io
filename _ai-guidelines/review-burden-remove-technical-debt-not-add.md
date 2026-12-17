@@ -3,7 +3,6 @@ theme: "quality-trust"
 theme_title: "Quality and trust"
 area: "review-burden"
 area_title: "Keep the review burden manageable for humans"
-order: 8
 ---
 
 ## Watch for technical debt, even where autonomous systems develop and review the software.

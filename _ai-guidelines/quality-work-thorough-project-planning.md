@@ -3,7 +3,6 @@ theme: "quality-trust"
 theme_title: "Quality and trust"
 area: "quality-work"
 area_title: "More quality work, not more code"
-order: 2
 ---
 
 ## Plan thoroughly: coding agents and people alike work better under clear instructions.

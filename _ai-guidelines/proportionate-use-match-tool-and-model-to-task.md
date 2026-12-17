@@ -3,7 +3,6 @@ theme: "environment"
 theme_title: "Environmental sustainability"
 area: "proportionate-use"
 area_title: "Use AI in proportion to your needs"
-order: 19
 ---
 
 ## Match the tool, and the model inside it, to what the task needs and no more.

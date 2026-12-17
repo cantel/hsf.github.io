@@ -3,7 +3,6 @@ theme: "environment"
 theme_title: "Environmental sustainability"
 area: "proportionate-use"
 area_title: "Use AI in proportion to your needs"
-order: 20
 ---
 
 ## Use LLMs to help build automation, such as scripts and workflows, rather than asking them to generate similar code on the fly each time.

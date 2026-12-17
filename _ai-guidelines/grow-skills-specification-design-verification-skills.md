@@ -3,7 +3,6 @@ theme: "skills-careers"
 theme_title: "Skills and careers"
 area: "grow-skills"
 area_title: "Grow your skills and judgement, AI or not"
-order: 11
 ---
 
 ## Build your specification, design and verification skills: they are where your judgement counts most when AI writes the code.

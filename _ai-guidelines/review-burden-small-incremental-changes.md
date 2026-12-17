@@ -3,7 +3,6 @@ theme: "quality-trust"
 theme_title: "Quality and trust"
 area: "review-burden"
 area_title: "Keep the review burden manageable for humans"
-order: 9
 ---
 
 ## Work under version control with one objective at a time: Keep changes not too large but also not too many.

@@ -3,7 +3,6 @@ theme: "quality-trust"
 theme_title: "Quality and trust"
 area: "quality-work"
 area_title: "More quality work, not more code"
-order: 4
 ---
 
 ## Design robust tests before you code, so that verification keeps pace with the code.

@@ -3,7 +3,6 @@ theme: "skills-careers"
 theme_title: "Skills and careers"
 area: "recognition"
 area_title: "Stay recognised and employable, AI or not"
-order: 16
 ---
 
 ## Invest in collaboration and personal growth too: mentoring, discussion and judgement stay with people.

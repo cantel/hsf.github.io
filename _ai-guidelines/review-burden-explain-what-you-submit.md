@@ -3,7 +3,6 @@ theme: "quality-trust"
 theme_title: "Quality and trust"
 area: "review-burden"
 area_title: "Keep the review burden manageable for humans"
-order: 7
 ---
 
 ## Hold AI-assisted contributions to the same standard as any other: A human owns and understands submitted work.
