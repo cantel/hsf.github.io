@@ -93,6 +93,25 @@ Each software project or experiment can reflect on the topical areas covered bel
 
 The guidelines in each topical area can be used directly as well, but it is up to software projects and experiments to decide how and what to implement, ideally providing feedback to expand the HSF’s perspective.
 
+<details markdown="1">
+<summary><h3>Guiding principles</h3></summary>
+
+Learning from the experience from the Pythia community software project, we have mapped these guidelines to a set of core values inspired by [CERN](https://careers.cern/cerns-values/), the [EU’s seven principles for trustworthy AI](https://op.europa.eu/en/publication-detail/-/publication/d3988569-0434-11ea-8c1f-01aa75ed71a1/language-en), our home institutes, and the references we cited in the guidelines themselves.
+
+These are:
+
+* Human accountability
+* Proportionality
+* Verifiability and independent acceptance
+* Transparency, disclosure and provenance
+* Bounded autonomy and control
+* Capability preservation
+* Security and privacy
+* Sustainability
+* Equity and access
+
+</details>
+
 </div>
 
 {% comment %}
