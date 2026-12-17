@@ -35,6 +35,14 @@ layout: plain
     padding-left: 12px;
     border-left: 4px solid #f39c12;
   }
+  /* Number the guidelines 1, 2, 3... in page order (CSS counter, no JavaScript) */
+  .ai-guidelines { counter-reset: guideline; }
+  .ai-guidelines .guideline h2::before {
+    counter-increment: guideline;
+    content: counter(guideline) ". ";
+    font-style: normal;
+    font-weight: bold;
+  }
   /* Preamble: grey box with a dark side bar; its heading is red with no underline,
      to set it apart from the guideline-area headings above. */
   .ai-guidelines .preamble {
@@ -121,5 +129,42 @@ These are:
 Show: [titles only](#titles-only) · [full text](#preamble)
 
 {% include ai-guidelines.html %}
+
+<div class="references" markdown="1">
+
+# References
+
+Sources cited in the guidelines, in APA style. Pages without a publication date are marked (n.d.), with the date we last retrieved them.
+
+* Bridgeford, E. W., Campbell, I., Chen, Z., Lin, Z., Ritz, H., Vandekerckhove, J., & Poldrack, R. A. (2025). *Ten simple rules for AI-assisted coding in science* (arXiv:2510.22254v2). arXiv. [https://arxiv.org/abs/2510.22254v2](https://arxiv.org/abs/2510.22254v2). The individual rules are in the paper's repository: [https://github.com/poldracklab/10sr_ai_assisted_coding](https://github.com/poldracklab/10sr_ai_assisted_coding)
+* CERN. (n.d.). *CERN's values*. Retrieved December 17, 2026, from [https://careers.cern/cerns-values/](https://careers.cern/cerns-values/)
+* Choudhuri, R., Moussaoui, F. A., Badea, C., Bird, C., Butler, J. L., Houck, B., Burnett, M., & Sarma, A. (2026). *"What should I do?" Guidelines for responsibly integrating AI in software engineering* (arXiv:2611.28996v1). arXiv. [https://arxiv.org/abs/2611.28996v1](https://arxiv.org/abs/2611.28996v1)
+* CodeCarbon. (n.d.). *EcoLogits calculator* [Web application]. Retrieved December 17, 2026, from [https://calculator.ecologits.ai/](https://calculator.ecologits.ai/)
+* Edmunds, S. C. (n.d.). *Responsible use of AI in research software*. Institute for Research Software. Retrieved December 17, 2026, from [https://www.software.ac.uk/guide/responsible-use-ai-research-software](https://www.software.ac.uk/guide/responsible-use-ai-research-software)
+* EVERSE. (n.d.). *AI guidance and practice*. RSQKit: Research Software Quality Kit. Retrieved December 17, 2026, from [https://everse.software/RSQKit/ai](https://everse.software/RSQKit/ai). Pages cited:
+  * [Use cases across the spectrum](https://everse.software/RSQKit/ai_usecases_across_the_spectrum)
+  * [Spectrum of intensity of AI usage](https://everse.software/RSQKit/spectrum_of_intensity_of_ai_usage)
+  * [Cross-cutting practices](https://everse.software/RSQKit/cross_cutting_practices)
+  * [Conversational interaction (intensity 1)](https://everse.software/RSQKit/conversational_interaction)
+  * [Conversational artefact creation (intensity 2)](https://everse.software/RSQKit/conversational_artefact_creation)
+  * [Conversational creation with zip files (intensity 3)](https://everse.software/RSQKit/conversational_creation_with_zip_files_etc)
+  * [Editor-integrated local assistant (intensity 5)](https://everse.software/RSQKit/editor_integrated_local_assistant)
+  * [Repository-aware assistance (intensity 6)](https://everse.software/RSQKit/repository_aware_assistance)
+  * [Constrained local tool-using agents (intensity 7)](https://everse.software/RSQKit/constrained_local_tool_using_agents)
+  * [Managed or cloud coding agents (intensity 8)](https://everse.software/RSQKit/managed_or_cloud_coding_agents)
+  * [CI/PR/repository agents (intensity 9)](https://everse.software/RSQKit/ci_pr_repository_agents)
+  * [Open-ended autonomous agents (intensity 10)](https://everse.software/RSQKit/open_ended_autonomous_agents)
+* High-Level Expert Group on Artificial Intelligence. (2019). *Ethics guidelines for trustworthy AI*. Publications Office of the European Union. [https://op.europa.eu/en/publication-detail/-/publication/d3988569-0434-11ea-8c1f-01aa75ed71a1/language-en](https://op.europa.eu/en/publication-detail/-/publication/d3988569-0434-11ea-8c1f-01aa75ed71a1/language-en)
+* Katz, D. S., Ahern, S., Barker, M., Cosden, I., Druskat, S., et al. (2026). *Research software in an age of AI-assisted development: Reflections from Edinburgh* [Report]. Zenodo. [https://doi.org/10.5281/zenodo.20321134](https://doi.org/10.5281/zenodo.20321134)
+* Nenadic, A., Sparks, M., & Sufi, S. (Eds.). (2026, November 12). *Developing research software with AI*. RSQKit: Research Software Quality Kit, EVERSE. [https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software)
+* OpenAI. (2026, December 9). *How much water and electricity does AI use?* [https://openai.com/index/how-much-water-and-electricity-does-ai-use/](https://openai.com/index/how-much-water-and-electricity-does-ai-use/)
+* Oviedo, F., Kazhamiaka, F., Choukse, E., Kim, A., Luers, A., Nakagawa, M., Bianchini, R., & Lavista Ferres, J. M. (2025). *Energy use of AI inference, efficiency pathways, and test-time scaling* (arXiv:2509.20241). arXiv. [https://arxiv.org/abs/2509.20241](https://arxiv.org/abs/2509.20241)
+* Smith, A. (2026, September 9). *Where does the rigor go? Research software and the future of trustworthy science* [Keynote presentation]. RSECon26, Sheffield, UK. Zenodo. [https://doi.org/10.5281/zenodo.22672891](https://doi.org/10.5281/zenodo.22672891)
+* Sustainable AI Group. (2026, September 29). *CLEER dashboard: AI inference energy + CO2e* [Data dashboard]. [https://cleerdash.sustainableaigroup.com/](https://cleerdash.sustainableaigroup.com/)
+* Umeokoli, M. (n.d.). *The responsible stack: EDI, green computing, and AI*. Institute for Research Software. Retrieved December 17, 2026, from [https://www.software.ac.uk/guide/responsible-stack-edi-green-computing-and-ai](https://www.software.ac.uk/guide/responsible-stack-edi-green-computing-and-ai)
+* US Research Software Engineer Association & Alliance for Data Science and AI. (n.d.). *Position statement on generative AI in the RSE workplace*. GitHub. Retrieved December 17, 2026, from [https://github.com/Academic-Data-Science-Alliance/rse-ai-position-statement/blob/main/RSE-AI-Final_Statement.md](https://github.com/Academic-Data-Science-Alliance/rse-ai-position-statement/blob/main/RSE-AI-Final_Statement.md)
+* Wilson, S. N. (2026, September 30). *Assessing sustainability costs of large-scale data in frontier AI* [Seminar]. HSF Seminars, CERN. [https://indico.cern.ch/event/1689368/](https://indico.cern.ch/event/1689368/)
+
+</div>
 
 </div>
