@@ -9,12 +9,12 @@ area_title: "Keep a critical eye on AI for coding"
 
 *Principles: Proportionality · Capability preservation · Bounded autonomy and control*
 
-### Examples of aims for this guideline
+### Example aims for this guideline
 
 * Keep a critical, evidence-based view of using AI for coding.
 
 <details markdown="1">
-<summary><h3>Explanation and reasoning</h3></summary>
+<summary><h3>Reasoning</h3></summary>
 
 * The evidence on benefits is mixed. Studies report productivity gains, yet one randomised trial found experienced developers slower while they believed they were faster, and effects depend on experience, task and codebase. ([Ten Rules, introduction](https://arxiv.org/html/2510.22254v2#S1))
 * An LLM is a probabilistic tool, not a person. Asking it to be an expert does not make it one. ([RSQKit, G2](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))
@@ -26,7 +26,7 @@ area_title: "Keep a critical eye on AI for coding"
 </details>
 
 <details markdown="1">
-<summary><h3>Operational suggestions</h3></summary>
+<summary><h3>Suggestions</h3></summary>
 
 * Learn the basics of how the tools work and the vocabulary used, for example stateless sessions, context rot and memory files. *[Capability preservation]* ([Ten Rules, Appendix A](https://arxiv.org/html/2510.22254v2#A1); [Ten Rules, rule 5](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/context/rule5.md))
 * Learn what each type of tool suits: conversational chat, IDE assistants and autonomous agents each trade automation against control. *[Proportionality · Capability preservation]* ([Ten Rules, section 2.1](https://arxiv.org/html/2510.22254v2#S2.SS1))

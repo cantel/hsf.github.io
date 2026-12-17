@@ -9,13 +9,13 @@ area_title: "More quality work, not more code"
 
 *Principles: Verifiability and independent acceptance · Human accountability · Bounded autonomy and control*
 
-### Examples of aims for this guideline
+### Example aims for this guideline
 
 * Develop or refactor code with LLMs so that it carries less technical debt, not more.
 * Speed up work you could confidently do yourself but that would take a lot of time.
 
 <details markdown="1">
-<summary><h3>Explanation and reasoning</h3></summary>
+<summary><h3>Reasoning</h3></summary>
 
 * Code arrives faster with AI, so checks have to be ready before it does. Automated checks stop that speed from turning into technical debt. ([Ten Rules, rule 7](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/testing/rule7.md))
 * Tests give people and AI tools a stable target and keep the intended behaviour apart from the implementation. They are also harder to misread than prose. ([RSQKit, CC2](https://everse.software/RSQKit/cross_cutting_practices); [Ten Rules, rule 6](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/testing/rule6.md))
@@ -27,7 +27,7 @@ area_title: "More quality work, not more code"
 </details>
 
 <details markdown="1">
-<summary><h3>Operational suggestions</h3></summary>
+<summary><h3>Suggestions</h3></summary>
 
 * Where verification is specific to your domain, check the research correctness of the output in a meaningful way. With a non-deterministic system, one passing run says little. *[Verifiability and independent acceptance · Human accountability]* ([RSQKit, G1](https://everse.software/RSQKit/ai); [RSQKit, G2](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software); [Ten Rules, rule 9](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/quality/rule9.md))
 * Before you start, outline how you will be able to evaluate the correctness of the solution. *[Verifiability and independent acceptance]* ([Ten Rules, rule 4](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/context/rule4.md); [Ten Rules, rule 2](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/prep/rule2.md)) Some ways to do it:

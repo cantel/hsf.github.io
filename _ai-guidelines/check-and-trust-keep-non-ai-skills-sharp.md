@@ -9,13 +9,13 @@ area_title: "Stay able to check and trust your code and results"
 
 *Principles: Capability preservation · Verifiability and independent acceptance · Human accountability*
 
-### Examples of aims for this guideline
+### Example aims for this guideline
 
 * Be able to check the quality of code written with AI.
 * Be able to trust the results that code produces.
 
 <details markdown="1">
-<summary><h3>Explanation and reasoning</h3></summary>
+<summary><h3>Reasoning</h3></summary>
 
 * Using AI well depends on judging what it produces, and that judgement does not appear on its own as AI use grows. Without it, plausible but incomplete or wrong answers are harder to spot. ([RSQKit, U9](https://everse.software/RSQKit/ai_usecases_across_the_spectrum))
 * Automated tests may not catch everything. Passing a generated test suite is not evidence that the science is right, and designing good checks takes expertise. ([RSQKit, U4](https://everse.software/RSQKit/ai_usecases_across_the_spectrum); [RSQKit, U9](https://everse.software/RSQKit/ai_usecases_across_the_spectrum))
@@ -26,7 +26,7 @@ area_title: "Stay able to check and trust your code and results"
 </details>
 
 <details markdown="1">
-<summary><h3>Operational suggestions</h3></summary>
+<summary><h3>Suggestions</h3></summary>
 
 * Allocate time to hone your non-AI skills, so that you can apply critical thinking and judge outputs from experience, beyond what automated tests catch. *[Capability preservation · Verifiability and independent acceptance]* ([RSQKit, U9](https://everse.software/RSQKit/ai_usecases_across_the_spectrum); [SSI, section 2](https://www.software.ac.uk/guide/responsible-use-ai-research-software))
 * Build fluency in at least one programming language and the basic concepts before relying on AI. Keep the decomposition, abstractions and architecture decisions wherever domain expertise or method is involved. *[Capability preservation · Human accountability]* ([Ten Rules, rule 2](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/prep/rule2.md))

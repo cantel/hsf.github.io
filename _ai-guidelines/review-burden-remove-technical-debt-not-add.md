@@ -9,14 +9,14 @@ area_title: "Keep the review burden manageable for humans"
 
 *Principles: Verifiability and independent acceptance · Proportionality · Bounded autonomy and control*
 
-### Examples of aims for this guideline
+### Example aims for this guideline
 
 * Develop or refactor code with LLMs so that it carries less technical debt, not more.
 * Keep the review burden of AI-assisted work manageable for the people who have to review it.
 * Keep reviewers able to understand and accept changes with confidence.
 
 <details markdown="1">
-<summary><h3>Explanation and reasoning</h3></summary>
+<summary><h3>Reasoning</h3></summary>
 
 * AI use can add debt. One analysis of over 200 million lines of code found more copy-pasted code and less refactoring as AI use grew. ([Ten Rules, introduction](https://arxiv.org/html/2510.22254v2#S1))
 * More generated code, commits or pull requests do not necessarily improve research software. The useful question is whether the workflow improves the software or only increases activity. ([RSQKit, G2](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software); [RSQKit, G3](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))
@@ -28,7 +28,7 @@ area_title: "Keep the review burden manageable for humans"
 </details>
 
 <details markdown="1">
-<summary><h3>Operational suggestions</h3></summary>
+<summary><h3>Suggestions</h3></summary>
 
 * Judge the system by whether the software gets easier to maintain, not by how much it produces. *[Proportionality · Verifiability and independent acceptance]* ([Ten Rules, introduction](https://arxiv.org/html/2510.22254v2#S1); [RSQKit, G3](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))
 * Ask the AI for diagnostic feedback before it changes anything: repeated code, deep nesting, long functions, tight coupling, magic numbers, inconsistent naming. Pick one issue and give a focused objective. *[Bounded autonomy and control · Proportionality]* ([Ten Rules, rule 10](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/quality/rule10.md))

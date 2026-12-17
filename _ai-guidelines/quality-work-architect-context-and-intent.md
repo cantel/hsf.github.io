@@ -30,7 +30,7 @@ area_title: "Get more quality work done"
 </details>
 
 <details markdown="1">
-<summary><h3>Operational suggestions</h3></summary>
+<summary><h3>Suggestions</h3></summary>
 
 * Sketch the solution before you prompt: inputs, outputs, constraints, edge cases, success criteria, and the existing code the new code has to fit. *[Human accountability · Verifiability and independent acceptance]* ([Ten Rules, rule 4](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/context/rule4.md))
 * Keep the framing and design decisions for yourself, as you have domain expertise and experience that you can’t guarantee an LLM or a coding agent will have, then hand over the translation into code. *[Capability preservation · Human accountability]* ([Ten Rules, rule 2](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/prep/rule2.md))

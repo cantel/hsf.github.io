@@ -9,12 +9,12 @@ area_title: "Stay recognised and employable, AI or not"
 
 *Principles: Verifiability and independent acceptance · Human accountability · Capability preservation*
 
-### Examples of aims for this guideline
+### Example aims for this guideline
 
 * Stay recognised and employable regardless of how much you use AI coding tools.
 
 <details markdown="1">
-<summary><h3>Explanation and reasoning</h3></summary>
+<summary><h3>Reasoning</h3></summary>
 
 * Scientific assumptions can depend on domain knowledge, data provenance and experimental context that code alone does not reveal. ([RSQKit, G2](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))
 * Code often embodies scientific reasoning and methodological decisions. ([Ten Rules, introduction](https://arxiv.org/html/2510.22254v2#S1))
@@ -25,7 +25,7 @@ area_title: "Stay recognised and employable, AI or not"
 </details>
 
 <details markdown="1">
-<summary><h3>Operational suggestions</h3></summary>
+<summary><h3>Suggestions</h3></summary>
 
 * Learn how your field handles the problem before you ask for code: standard tools, data formats, existing implementations and conventions. *[Capability preservation · Verifiability and independent acceptance]* ([Ten Rules, rule 1](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/prep/rule1.md); [Microsoft, DP1, Table II(a)](https://arxiv.org/abs/2611.28996v1))
 * Assert your domain expertise in decomposition, method and architecture decisions, and keep your coding skills rigorous enough to review what the AI writes. *[Capability preservation · Human accountability]* ([Ten Rules, rule 2](https://github.com/poldracklab/10sr_ai_assisted_coding/blob/f1832c85d9b67e7943799c4a95315472f5e006e1/paper/rules/prep/rule2.md))

@@ -9,13 +9,13 @@ area_title: "Stay recognised and employable, AI or not"
 
 *Principles: Transparency, disclosure and provenance · Human accountability · Capability preservation*
 
-### Examples of aims for this guideline
+### Example aims for this guideline
 
 * Stay recognised and employable regardless of how much you use AI coding tools.
 * Make visible the parts of software work where domain-specific expertise is needed, for example infrastructure-level software packages and complex simulation packages.
 
 <details markdown="1">
-<summary><h3>Explanation and reasoning</h3></summary>
+<summary><h3>Reasoning</h3></summary>
 
 * Code alone does not reveal scientific assumptions and experimental context - domain knowledge can be crucial. ([RSQKit, G2](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))
 * Consequences from lack of human judgement can be severe, for instance, for clinical or safety-critical software. ([RSQKit, G2](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))
@@ -25,7 +25,7 @@ area_title: "Stay recognised and employable, AI or not"
 </details>
 
 <details markdown="1">
-<summary><h3>Operational suggestions</h3></summary>
+<summary><h3>Suggestions</h3></summary>
 
 * In project pages, papers and reports, describe the decisions in the software that people made and why: assumptions, validation choices and rejected alternatives. *[Transparency, disclosure and provenance · Human accountability]* ([Microsoft, DP2 and DP6, Table II(a)](https://arxiv.org/abs/2611.28996v1))
 * Mark which contributions were AI-generated and which were human-authored, so that the human work is visible. *[Transparency, disclosure and provenance]* ([Microsoft, CC6, Table II(b)](https://arxiv.org/abs/2611.28996v1); [RSQKit, Q9](https://everse.software/RSQKit/ci_pr_repository_agents))

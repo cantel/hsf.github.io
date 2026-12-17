@@ -9,12 +9,12 @@ area_title: "Grow your skills and judgement, AI or not"
 
 *Principles: Capability preservation · Verifiability and independent acceptance · Human accountability*
 
-### Examples of aims for this guideline
+### Example aims for this guideline
 
 * Develop your skills and judgement even when you use AI coding tools.
 
 <details markdown="1">
-<summary><h3>Explanation and reasoning</h3></summary>
+<summary><h3>Reasoning</h3></summary>
 
 * A person who only reviews, and no longer creates or investigates, can build false familiarity quickly. ([RSQKit, G3](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))
 * If you cannot understand the code, documentation or output, you cannot rely on it. ([RSQKit, G3](https://everse.software/RSQKit/how_do_you_use_AI_to_develop_quality_research_software))
@@ -24,7 +24,7 @@ area_title: "Grow your skills and judgement, AI or not"
 </details>
 
 <details markdown="1">
-<summary><h3>Operational suggestions</h3></summary>
+<summary><h3>Suggestions</h3></summary>
 
 * Before you accept a change, check that you can say what changed, why, and how it was checked. If you can't, you have lost control of the change. *[Human accountability · Verifiability and independent acceptance]* ([RSQKit, Q5](https://everse.software/RSQKit/editor_integrated_local_assistant); [RSQKit, Q7](https://everse.software/RSQKit/constrained_local_tool_using_agents))
 * Ask the AI to explain each line of code it wrote, and write your own learning notes. *[Capability preservation]* ([Microsoft, MW3, Table II(b)](https://arxiv.org/abs/2611.28996v1); [RSQKit, Q1](https://everse.software/RSQKit/conversational_interaction))

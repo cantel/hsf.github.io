@@ -9,14 +9,14 @@ area_title: "Use AI at a cost you know and can justify"
 
 *Principles: Transparency, disclosure and provenance · Sustainability*
 
-### Examples of aims for this guideline
+### Example aims for this guideline
 
 * Estimate and disclose the energy and carbon of GenAI use in a coding session.
 * Make your methods and their cost visible, so that others can use the metadata in environmental impact studies.
 * Show that scientific gains can come from responsible scientific methods.
 
 <details markdown="1">
-<summary><h3>Explanation and reasoning</h3></summary>
+<summary><h3>Reasoning</h3></summary>
 
 * Measuring the environmental impact of GenAI use is not an easy task. The energy footprint depends on the data centre where the AI runs, and that information has to come from the model or the provider, and often this is considered sensitive data and it is not shared. Some relevant literature / examples as of 12/2026 are here: ([CLEER dashboard](https://cleerdash.sustainableaigroup.com/)), ([Joule (2026) 102430](https://arxiv.org/abs/2509.20241)), ([OpenAI 2026 paper](https://openai.com/index/how-much-water-and-electricity-does-ai-use/))
 * Institutions who can host local models will make decision on which infrastructure you use and which hardware is bought for serving these models. Green computing practice includes favouring providers with verified renewable commitments, extending hardware lifetimes, auditing procurement chains and asking for recycling documentation. ([SSI stack, sections 1 and 2](https://www.software.ac.uk/guide/responsible-stack-edi-green-computing-and-ai))
@@ -28,7 +28,7 @@ area_title: "Use AI at a cost you know and can justify"
 </details>
 
 <details markdown="1">
-<summary><h3>Operational suggestions</h3></summary>
+<summary><h3>Suggestions</h3></summary>
 
 * Estimate the energy and carbon of GenAI use in a coding session, using calculators or tools. Some examples of online calculators are here: [EcoLogits Calculator](https://calculator.ecologits.ai/), [CLEER](https://cleerdash.sustainableaigroup.com/). *[Sustainability · Transparency, disclosure and provenance]*
 * Publish and communicate the methods you used, the LLM and the hardware, and highlight the responsibilities involved. *[Transparency, disclosure and provenance · Human accountability]* ([SSI, section 2](https://www.software.ac.uk/guide/responsible-use-ai-research-software))
