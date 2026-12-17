@@ -120,6 +120,34 @@ These are:
 
 </details>
 
+<details markdown="1">
+<summary><h3>Acknowledgements</h3></summary>
+
+These guidelines draw on the input and discussions of:
+
+* the [HEP Software Foundation](https://hepsoftwarefoundation.org);
+* the speakers and participants of the ["Responsible AI-assisted coding and common training aspects" HSF meetings](https://indico.cern.ch/category/7976/);
+* representatives of the [EuCAIF Fair & Sustainable WG](https://eucaif.org/activities/);
+* the [Interexperiment ML working group at CERN](https://iml.web.cern.ch/);
+* the [EVERSE project](https://everse.software/) and the [RSQKit](https://everse.software/RSQKit/) in particular;
+* the recent ["Towards a National-Scale AI Collaboration in HEP" US blueprint workshop](https://indico.flatironinstitute.org/event/4120/);
+* the in-person and remote participants of the [WLCG/HSF Workshop](https://indico.cern.ch/event/1655190/);
+* the participants of the joint meeting "Responsible Research Computing and AI-Assisted Software Development" at the University of Manchester, organised by the [C++ Users Group](https://research-it.manchester.ac.uk/news/2025/06/24/launch-of-the-c-user-group/) and [Green Compute for Research @UoM](https://research-it.manchester.ac.uk/news/2026/02/03/green-compute-for-research-uom/) within the [CaDiR community](https://research-it.manchester.ac.uk/building-communities/).
+
+These acknowledgements recognise contributions to the discussion. The guidelines themselves are the curators' synthesis, and the groups named have not necessarily endorsed every point.
+
+#### Curators
+
+Caterina Doglioni and Claire Antel, with input from Tobias Fitschen, Nicole Skidmore, Michael Sparks and Michel Villanueva-Perez.
+
+#### AI declaration
+
+Generative AI was used to prepare this page: see our [AI declaration](aidecl-ai-assisted-coding-guidelines.yml). The declaration follows the format of [ai-declaration.org](https://ai-declaration.org/).
+
+</details>
+
+**How to read these guidelines:** each guideline is a short statement followed by its aims, and the "Reasoning" and "Suggestions" drop-downs (click the ▸ arrow) open the explanation behind it and practical steps you can take.
+
 </div>
 
 {% comment %}
