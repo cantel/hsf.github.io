@@ -94,6 +94,8 @@ layout: plain
 # Preamble
 
 This is a living document, meaning that it will be updated regularly (on the HSF Github).
+It was built together with the community, see list of Acknowledgements below.
+While the guidelines are community driven, they are substantiated through various published resources provided below.
 
 The guidelines are meant as a shared starting point, rather than a set of rules.
 
