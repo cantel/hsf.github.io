@@ -93,7 +93,7 @@ layout: plain
 
 # Preamble
 
-The guidelines are meant as a shared starting point for responsible use of AI-assisted coding tools within our communities starting from the [HEP Software Foundation](https://hepsoftwarefoundation.org/) and the [EuCAIF FAIR and Sustainable Working Group](https://eucaif.org/working-groups/), see the acknowledgements for further contributions), co-designed and built with the members of our community. 
+The guidelines are meant as a shared starting point for responsible use of AI-assisted coding tools within our communities starting from the [HEP Software Foundation](https://hepsoftwarefoundation.org/) and the [EuCAIF FAIR and Sustainable Working Group](https://eucaif.org/working-groups/) (see the acknowledgements for further contributions), co-designed and built with the members of our community.
 These guidelines are community-driven, and have been inspired by and are complemented by various published resources provided below.
 
 These guidelines are not to be taken as a set of rules. 
@@ -102,7 +102,7 @@ The guidelines in each topical area can be used directly as well, but it is up t
 
 This is a living document, meaning that it will be updated regularly. Issues/feedback can be posted on [the HSF Github](https://github.com/HSF/hsf.github.io).
 
-These guidelines do not cover **security**, **privacy** and **legal matters** - for these aspects, software projects should defer to guidelines of their institution, laboratory and collaboration. For CERN, you can consult the [CERN Security Principles when using AI Tools](https://security.web.cern.ch/rules/en/ai-tools.shtml) and the resources from the [OWASP GenAI Security Project](https://genai.owasp.org/resources/), the [CERN rules on Privacy and AI](https://privacy.web.cern.ch/data-privacy-practice/artificial-intelligence-ai/), and the [General considerations on AI Coding tools](https://ai-coding-tools.docs.cern.ch/considerations/)/. 
+These guidelines do not cover **security**, **privacy** and **legal matters** - for these aspects, software projects should defer to guidelines of their institution, laboratory and collaboration. For CERN, you can consult the [CERN Security Principles when using AI Tools](https://security.web.cern.ch/rules/en/ai-tools.shtml) and the resources from the [OWASP GenAI Security Project](https://genai.owasp.org/resources/), the [CERN rules on Privacy and AI](https://privacy.web.cern.ch/data-privacy-practice/artificial-intelligence-ai/), and [General considerations on AI Coding tools](https://ai-coding-tools.docs.cern.ch/considerations/).
 
 <details markdown="1">
 <summary><h3>Guiding principles</h3></summary>
@@ -141,7 +141,7 @@ These acknowledgements recognise contributions to the discussion. The guidelines
 
 #### Curators
 
-Caterina Doglioni and Claire Antel, with input from Tobias Fitschen, Nicole Skidmore, Michael Sparks and Michel Villanueva-Perez.
+Caterina Doglioni and Claire Antel, with input from Tobias Fitschen, Nicole Skidmore, Michael Sparks and Michel Hernandez Villanueva.
 
 #### AI declaration
 
