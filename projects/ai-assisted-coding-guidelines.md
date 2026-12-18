@@ -123,6 +123,21 @@ These are:
 </details>
 
 <details markdown="1">
+<summary><h3>Guidelines elsewhere</h3></summary>
+
+On matters of **security**, we defer to guidelines at:
+* (for CERN) [CERN Security Principles when using AI Tools](https://security.web.cern.ch/rules/en/ai-tools.shtml)
+* [OWASP GenAI Security Project](https://genai.owasp.org/resources/)
+
+On matters of **privacy** we defer to guidelines at:
+* (for CERN) [CERN rules on Privacy and AI](https://privacy.web.cern.ch/data-privacy-practice/artificial-intelligence-ai/)
+
+On matters of **security**, **privacy** and **legal matters** at CERN, please read:
+* (for CERN) [AI Coding tools: General considerations](https://ai-coding-tools.docs.cern.ch/considerations/)
+
+</details>
+
+<details markdown="1">
 <summary><h3>Acknowledgements</h3></summary>
 
 These guidelines draw on the input and discussions of:
